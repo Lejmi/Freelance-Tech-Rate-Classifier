@@ -13,7 +13,7 @@ A multiclass classification project that predicts whether a freelance tech missi
 ## 👥 Authors
 
 - **Abdelmajid TABESSI**
-- **Partner**
+- **Ahmed Ameur Lejmi**
 
 ## 📋 Problem Statement
 
